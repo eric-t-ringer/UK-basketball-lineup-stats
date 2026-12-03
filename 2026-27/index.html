@@ -1288,7 +1288,7 @@
   // Rotation heatmap: one row per player, one column per game, shaded by minutes.
   // Hand-written headline for the main view, set after reviewing the chart; shows only in the main view with no date range,
   // and only while the latest game in the data is the one it was written through (null = use the automatic headline).
-  const ROTATION_HEADLINE = {text: "Kepnang replaced Moreno in the starting five, and Momcilovic still leads in minutes", through: "2026-11-27-wichita-state"};
+  const ROTATION_HEADLINE = {text: "Moreno is back in the starting five, and Momcilovic still leads in minutes", through: "2026-12-02-virginia"};
   const rotGames = () => {
     const rows = inScope('rotation');
     const games = [...new Map(rows.map((r) => [r.game_id, r])).values()].sort((a, b) => a.date < b.date ? -1 : 1);
@@ -1407,7 +1407,7 @@
   const ONOFF = {games: 8, onShare: 0.25, offMin: 40, headGap: 15, headOff: 80};
   // Hand-written headline for the main view, set after reviewing the chart. It shows only in the main view with no date range, and only while
   // the data still has the official-game count it was written for (null = use the automatic headline).
-  const ONOFF_HEADLINE = {text: null, official_games: null};
+  const ONOFF_HEADLINE = {text: "Kentucky's margin has changed little with most players on the floor or off it", official_games: 8};
   // Completed seasons chart on/off over games against SEC, major-conference and postseason opponents by default: starters sit mostly in
   // lopsided wins over weaker teams, which inflates their bench numbers when every game counts.
   const onoffScope = () => {
@@ -1516,7 +1516,7 @@
   const USG = {games: 5, minShare: 0.10};
   // Hand-written headline for the main view, set after reviewing the chart; shows only in the main view with no date range,
   // and only while the latest game in the data is the one it was written through (null = use the automatic headline).
-  const USAGE_HEADLINE = {text: "Moreno has been Kentucky's most efficient scorer while carrying one of its biggest loads", through: "2026-11-27-wichita-state"};
+  const USAGE_HEADLINE = {text: "Moreno has been Kentucky's most efficient scorer while carrying one of its biggest loads", through: "2026-12-02-virginia"};
   const usgState = () => {
     const t = inScope('scope_totals')[0], rows = inScope('player_box');
     const teamMin = rows.reduce((s, r) => s + r.minutes, 0) / 5;
