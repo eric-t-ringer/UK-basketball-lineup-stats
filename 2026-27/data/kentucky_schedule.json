@@ -127,8 +127,9 @@
   "venue": "John Paul Jones Arena, Charlottesville",
   "tipoff_et": "7:15 pm",
   "game_type": "Regular season",
-  "result": null,
-  "lineups_loaded": false
+  "result": "W 76-73",
+  "lineups_loaded": true,
+  "box_score_url": "https://storage.googleapis.com/ukathletics-com/2026/12/6add7969-uk_virginia_book_120226.pdf"
  },
  {
   "game_id": "2026-12-05-appalachian-state",
